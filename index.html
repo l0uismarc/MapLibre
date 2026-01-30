@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>MapLibre</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <html>
+<head>
+
+  <meta charset='utf-8' />
+
+  <title>MapLibreGL</title>
+
+  <script src="https://unpkg.com/pmtiles@3.0.6/dist/pmtiles.js"></script>
+
+  <script src="https://unpkg.com/maplibre-gl@^5.16.0/dist/maplibre-gl.js"></script>
+
+  <link href="https://unpkg.com/maplibre-gl@^5.16.0/dist/maplibre-gl.css" rel="stylesheet" />
+
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js" ></script>
+  
+  <div id="menu" style="position:absolute; top:10px; left:55px; background:white; padding:10px; border-radius:8px; font-family:Arial; font-size:14px; box-shadow:0 2px 6px rgba(0,0,0,0.2);width: 150px">
+<b>Couches</b><br><br>
+
+<label><input type="checkbox" id="communes" checked onchange="switchlayer('communes')"> Communes</label><br>
+
+<label><input type="checkbox" id="Cadastre" onchange="switchlayer('Cadastre')"> Cadastre</label><br>
+
+<label><input type="checkbox" id="PLU" onchange="switchlayer('PLU')"> PLU (zones)</label><br>
+
+<label><input type="checkbox" id="PLUcontour" onchange="switchlayer('PLUcontour')"> PLU (contours)</label><br>
+
+<label><input type="checkbox" id="batifill" onchange="switchlayer('batifill')"> Bâtiments 2D</label><br>
+
+<label><input type="checkbox" id="vegetation" onchange="switchlayer('vegetation')"> Végétation</label><br>
+
+<label><input type="checkbox" id="batiments" onchange="switchlayer('batiments')"> Bâtiments 3D</label><br>
+
+<label><input type="checkbox" id="lignesmetros" checked onchange="switchlayer('lignesmetros')"> Métro</label><br>
+
+<label><input type="checkbox" id="VLS" onchange="switchlayer('VLS')"> VLS</label><br>
+
+<label><input type="checkbox" id="Parcsrelais" checked onchange="switchlayer('Parcsrelais')"> Parcs relais</label>
+
+</div>
+  
+<style>
+</style>
+</head>
+<body>
+<div id='map'> </div> 
+  
+<div id='ongletsgeo'>
+  
+  <div class="btn-group-sm" role="group" aria-label="Small button group">
+    
+  <button type="button" id="Rennes" class="btn btn-outline-primary">Vue départ</button>
+  <button type="button" id="Gare" class="btn btn-outline-primary">Gare SNCF</button>
+  <button type="button" id="Rennes1" class="btn btn-outline-primary">Université Rennes 1</button>
+  <button type="button" id="Rennes2" class="btn btn-outline-primary">Université Rennes 2</button>
+</div>
+  
+<script>
+
+</script>
+</body>
+</html>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>
